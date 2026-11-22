@@ -68,7 +68,7 @@
           "name": "Kann meine Buchhaltungssoftware Zahlungen nicht schon selbst zuordnen?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Oft ja. Lexware Office und sevDesk zum Beispiel holen Kontoumsätze ab und schlagen vor, welche Zahlung zu welcher Rechnung gehört. Wenn Ihre Rechnungen dort geschrieben werden, nutzen Sie das zuerst. Eine eigene Automatisierung lohnt sich vor allem, wenn Rechnungen aus mehreren Programmen kommen oder die Ausnahmen viel Zeit kosten."
+            "text": "Oft ja. Lexware Office und sevdesk zum Beispiel holen Kontoumsätze ab und schlagen vor, welche Zahlung zu welcher Rechnung gehört. Wenn Ihre Rechnungen dort geschrieben werden, nutzen Sie das zuerst. Eine eigene Automatisierung lohnt sich vor allem, wenn Rechnungen aus mehreren Programmen kommen oder die Ausnahmen viel Zeit kosten."
           }
         },
         {
@@ -171,7 +171,7 @@
 
       <h2>Was eine Automatisierung übernimmt</h2>
       <h3>Kontoumsätze abholen</h3>
-      <p>Die Umsätze Ihres Geschäftskontos kommen täglich über eine Bankschnittstelle in den Workflow. Dafür reicht ein reiner Lesezugriff. Wo eine Schnittstelle nicht in Frage kommt, genügt ein Export der Kontoumsätze aus dem Online-Banking, zum Beispiel als CSV- oder CAMT-Datei.</p>
+      <p>Die Umsätze Ihres Geschäftskontos kommen täglich in den Workflow, und zwar über die Bankanbindung Ihrer Buchhaltungssoftware oder über einen von der BaFin zugelassenen Kontoinformationsdienst. Dafür reicht ein reiner Lesezugriff. Wo eine Anbindung nicht in Frage kommt, genügt ein Export der Kontoumsätze aus dem Online-Banking, zum Beispiel als CSV- oder CAMT-Datei.</p>
       <h3>Zahlungen zuordnen</h3>
       <p>Jeder Zahlungseingang wird mit den offenen Rechnungen verglichen: zuerst die Rechnungsnummer im Verwendungszweck, dann Betrag, Name des Zahlers und Datum. Eine Zahlung, die genau 2 oder 3 Prozent unter dem Rechnungsbetrag liegt und innerhalb der Skontofrist kommt, wird als Zahlung mit Skonto erkannt. Für Kunden, die immer vom selben Konto zahlen, merkt sich der Workflow die Verbindung.</p>
       <h3>Unklare Fälle sammeln</h3>
@@ -182,7 +182,7 @@
       <p>Für überfällige Rechnungen bereitet der Workflow eine freundliche Zahlungserinnerung vor, mit Rechnungsnummer, Betrag und der Rechnung im Anhang. Sie lesen kurz drüber und schicken sie mit einem Klick ab, oder Sie greifen lieber zum Telefon. Automatisch verschickt wird nichts.</p>
 
       <h2>Was Ihre Buchhaltungssoftware schon kann</h2>
-      <p>Bevor Sie etwas bauen lassen, lohnt ein Blick in die Software, die Sie schon haben. Lexware Office und sevDesk zum Beispiel holen Kontoumsätze ab und schlagen vor, welche Zahlung zu welcher Rechnung gehört. Lexware Office führt dazu eine Liste offener Posten. Wenn Sie Ihre Rechnungen dort schreiben und Ihr Geschäftskonto angebunden ist, schalten Sie diese Funktionen zuerst ein. Das kostet nichts extra und ist oft schon genug.</p>
+      <p>Bevor Sie etwas bauen lassen, lohnt ein Blick in die Software, die Sie schon haben. Lexware Office und sevdesk zum Beispiel holen Kontoumsätze ab und schlagen vor, welche Zahlung zu welcher Rechnung gehört. Lexware Office führt dazu eine Liste offener Posten. Wenn Sie Ihre Rechnungen dort schreiben und Ihr Geschäftskonto angebunden ist, nutzen Sie diese Funktionen zuerst. Oft reicht das schon.</p>
       <p>Eine eigene Automatisierung lohnt sich vor allem in drei Fällen:</p>
       <ul>
         <li>Rechnungen kommen aus mehreren Quellen, etwa aus einer Branchensoftware, einem Online-Shop und Word-Vorlagen, und keine Software sieht alle offenen Posten.</li>
@@ -195,10 +195,10 @@
       <ul>
         <li><strong>Verzug durch Mahnung.</strong> Zahlt der Kunde nach Fälligkeit nicht, kommt er mit einer Mahnung in Verzug (§ 286 Abs. 1 BGB).</li>
         <li><strong>Verzug nach 30 Tagen.</strong> Spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung ist der Kunde auch ohne Mahnung in Verzug. Bei Privatkunden gilt das nur, wenn die Rechnung ausdrücklich auf diese Folge hinweist (§ 286 Abs. 3 BGB). Dieser Hinweis gehört in Ihre Rechnungsvorlage.</li>
-        <li><strong>Verzugszinsen.</strong> Ab Verzug können Sie Zinsen verlangen: gegenüber Privatkunden 5 Prozentpunkte über dem Basiszinssatz, zwischen Unternehmen 9 Prozentpunkte. Gegenüber Unternehmen kommt eine Pauschale von 40 Euro dazu (§ 288 BGB). Der Basiszinssatz liegt seit 1. Juli 2026 bei 1,52 Prozent.</li>
-        <li><strong>VOB/B.</strong> Ist die VOB/B vereinbart, werden Abschlagszahlungen 21 Tage nach Zugang der Aufstellung fällig und die Schlusszahlung spätestens 30 Tage nach Zugang der Schlussrechnung (§ 16 VOB/B).</li>
+        <li><strong>Verzugszinsen.</strong> Ab Verzug können Sie Zinsen verlangen: gegenüber Privatkunden 5 Prozentpunkte über dem Basiszinssatz, zwischen Unternehmen 9 Prozentpunkte. Gegenüber Unternehmen kommt eine Pauschale von 40 Euro dazu (§ 288 BGB). Der Basiszinssatz liegt seit 1. Juli 2026 bei 1,52 Prozent und wird jeweils zum 1. Januar und 1. Juli neu festgelegt.</li>
+        <li><strong>VOB/B.</strong> Ist die VOB/B vereinbart, werden Abschlagszahlungen 21 Tage nach Zugang der Aufstellung fällig und die Schlusszahlung spätestens 30 Tage nach Zugang der Schlussrechnung. Auf höchstens 60 Tage verlängern lässt sich das nur, wenn es sachlich gerechtfertigt und ausdrücklich vereinbart ist (§ 16 VOB/B).</li>
       </ul>
-      <p>Ein Beispiel: Ein Geschäftskunde zahlt eine Rechnung über 20.000 Euro 30 Tage zu spät. Bei 10,52 Prozent Jahreszins sind das rund 173 Euro Verzugszinsen plus 40 Euro Pauschale. Ob Sie das einfordern, ist eine Frage der Kundenbeziehung. Wichtiger ist, dass Ihnen die überfällige Rechnung überhaupt auffällt, und zwar nach Tagen, nicht nach Monaten.</p>
+      <p>Ein Beispiel: Ein Geschäftskunde ist mit einer Rechnung über 20.000 Euro 30 Tage in Verzug. Bei 10,52 Prozent Jahreszins (Stand zweites Halbjahr 2026) sind das rund 173 Euro Verzugszinsen plus 40 Euro Pauschale. Ob Sie das einfordern, ist eine Frage der Kundenbeziehung. Wichtiger ist, dass Ihnen die überfällige Rechnung überhaupt auffällt, und zwar nach Tagen, nicht nach Monaten.</p>
 
       <h2>Weniger zuordnen von Anfang an</h2>
       <p>Die beste Zuordnung ist die, die gar nicht nötig wird. Ein paar Kleinigkeiten auf der Rechnung helfen jedem Abgleich, ob automatisch oder von Hand:</p>
@@ -235,12 +235,12 @@
       <h3>Bestandsaufnahme im Erstgespräch</h3>
       <p>Wir gehen durch, wo Ihre Rechnungen entstehen, welche Software und welche Bank Sie nutzen und wie der Abgleich heute läuft. Oft reicht es, eine Funktion in Ihrer vorhandenen Software einzuschalten und die Rechnungsvorlage anzupassen. Dann sage ich Ihnen das. Das Gespräch kostet nichts.</p>
       <h3>Zahlungsabgleich, der zu Ihren Abläufen passt</h3>
-      <p>Wo die vorhandene Software nicht reicht, baue ich einen Workflow, der Kontoumsätze mit Lesezugriff abholt, sie den offenen Rechnungen aus allen Ihren Quellen zuordnet, unklare Fälle mit Vorschlag sammelt und Zahlungserinnerungen zur Freigabe vorbereitet. Die Ergebnisse gehen in die Buchhaltung oder in die Liste, mit der Sie und Ihr Steuerberater heute arbeiten. Mehr dazu unter <a href="ki-automatisierung.html">KI-Automatisierung</a>.</p>
+      <p>Wo die vorhandene Software nicht reicht, baue ich einen Workflow, der Kontoumsätze mit Lesezugriff abholt, sie den offenen Rechnungen aus Ihren verschiedenen Rechnungsquellen zuordnet, unklare Fälle mit Vorschlag sammelt und Zahlungserinnerungen zur Freigabe vorbereitet. Die Ergebnisse gehen in die Buchhaltung oder in die Liste, mit der Sie und Ihr Steuerberater heute arbeiten. Mehr dazu unter <a href="ki-automatisierung.html">KI-Automatisierung</a>.</p>
       <p>Sie bekommen vorher ein schriftliches Angebot mit festem Preis und festem Termin. Und wenn sich bei Ihrem Rechnungsvolumen eine eigene Lösung nicht lohnt, sage ich Ihnen das.</p>
 
       <h2>Häufige Fragen</h2>
       <h3>Kann meine Buchhaltungssoftware Zahlungen nicht schon selbst zuordnen?</h3>
-      <p>Oft ja. Lexware Office und sevDesk zum Beispiel holen Kontoumsätze ab und schlagen vor, welche Zahlung zu welcher Rechnung gehört. Wenn Ihre Rechnungen dort geschrieben werden, nutzen Sie das zuerst. Eine eigene Automatisierung lohnt sich vor allem, wenn Rechnungen aus mehreren Programmen kommen oder die Ausnahmen viel Zeit kosten.</p>
+      <p>Oft ja. Lexware Office und sevdesk zum Beispiel holen Kontoumsätze ab und schlagen vor, welche Zahlung zu welcher Rechnung gehört. Wenn Ihre Rechnungen dort geschrieben werden, nutzen Sie das zuerst. Eine eigene Automatisierung lohnt sich vor allem, wenn Rechnungen aus mehreren Programmen kommen oder die Ausnahmen viel Zeit kosten.</p>
       <h3>Ab wann ist ein Kunde in Verzug?</h3>
       <p>Mit einer Mahnung nach Fälligkeit, und spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung (§ 286 BGB). Bei Privatkunden gilt die 30-Tage-Regel nur, wenn die Rechnung ausdrücklich auf diese Folge hinweist. Im Einzelfall klären Sie das mit einem Anwalt.</p>
       <h3>Darf eine Software Zahlungserinnerungen selbst verschicken?</h3>
@@ -254,9 +254,9 @@
       <ul>
         <li><a href="https://www.gesetze-im-internet.de/bgb/__286.html" rel="noopener">§ 286 BGB</a> (Verzug des Schuldners) und <a href="https://www.gesetze-im-internet.de/bgb/__288.html" rel="noopener">§ 288 BGB</a> (Verzugszinsen und Pauschale)</li>
         <li><a href="https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-juli-2026-anpassung-auf-1-52--941386" rel="noopener">Deutsche Bundesbank: Basiszinssatz zum 1. Juli 2026</a></li>
-        <li>Vergabe- und Vertragsordnung für Bauleistungen Teil B (VOB/B), § 16 Zahlung</li>
+        <li><a href="https://dejure.org/gesetze/VOB-B/16.html" rel="noopener">§ 16 VOB/B</a> (Zahlung)</li>
         <li><a href="https://www.lexware.de/funktionen/offene-posten-liste/" rel="noopener">Lexware Office: Offene Posten</a> und <a href="https://help.lexware.de/de-form/articles/548900-zuordnungsvorschlage-fur-deine-bankumsatze" rel="noopener">Zuordnungsvorschläge für Bankumsätze</a></li>
-        <li><a href="https://www.sevdesk.de/blog/automatisierter-bankabgleich/" rel="noopener">sevDesk: Automatisierter Bankabgleich</a></li>
+        <li><a href="https://www.sevdesk.de/blog/automatisierter-bankabgleich/" rel="noopener">sevdesk: Zahlungsabgleich automatisieren</a></li>
       </ul>
     </div>
   </div>
