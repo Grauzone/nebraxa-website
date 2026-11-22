@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zahlungseingänge automatisch abgleichen: Wer hat bezahlt? | Nebraxa</title>
+<meta name="description" content="Zahlungseingänge automatisch mit offenen Rechnungen abgleichen: Wie der Abgleich mit dem Bankkonto funktioniert, was Ihre Buchhaltungssoftware schon kann, wann ein Kunde in Verzug ist und was Handarbeit bleibt.">
+<link rel="canonical" href="https://nebraxa.de/zahlungseingang-automatisieren.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nebraxa">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://nebraxa.de/zahlungseingang-automatisieren.html">
+<meta property="og:title" content="Zahlungseingänge automatisch abgleichen: Wer hat bezahlt, wer nicht?">
+<meta property="og:description" content="Wie der Abgleich von Kontoauszug und offenen Rechnungen automatisch läuft, was Ihre Buchhaltungssoftware schon kann und wann ein Kunde in Verzug ist.">
+<meta property="og:image" content="https://nebraxa.de/og-zahlungseingang-automatisieren.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Zahlungseingänge automatisch abgleichen – Ratgeber von Nebraxa">
+<meta property="article:published_time" content="2026-11-22">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Zahlungseingänge automatisch abgleichen: Wer hat bezahlt, wer nicht?",
+      "description": "Zahlungseingänge automatisch mit offenen Rechnungen abgleichen: Wie der Abgleich mit dem Bankkonto funktioniert, was Ihre Buchhaltungssoftware schon kann, wann ein Kunde in Verzug ist und was Handarbeit bleibt.",
+      "datePublished": "2026-11-22",
+      "dateModified": "2026-11-22",
+      "author": {
+        "@type": "Person",
+        "name": "Vladimir Mikulicic"
+      },
+      "publisher": {
+        "@id": "https://nebraxa.de/#organisation"
+      },
+      "mainEntityOfPage": "https://nebraxa.de/zahlungseingang-automatisieren.html",
+      "image": "https://nebraxa.de/og-zahlungseingang-automatisieren.png",
+      "inLanguage": "de"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Startseite",
+          "item": "https://nebraxa.de/"
+        },
+        {"@type": "ListItem", "position": 2, "name": "Ratgeber", "item": "https://nebraxa.de/ratgeber.html"},
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Zahlungseingang automatisieren",
+          "item": "https://nebraxa.de/zahlungseingang-automatisieren.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kann meine Buchhaltungssoftware Zahlungen nicht schon selbst zuordnen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oft ja. Lexware Office und sevDesk zum Beispiel holen Kontoumsätze ab und schlagen vor, welche Zahlung zu welcher Rechnung gehört. Wenn Ihre Rechnungen dort geschrieben werden, nutzen Sie das zuerst. Eine eigene Automatisierung lohnt sich vor allem, wenn Rechnungen aus mehreren Programmen kommen oder die Ausnahmen viel Zeit kosten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ab wann ist ein Kunde in Verzug?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mit einer Mahnung nach Fälligkeit, und spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung (§ 286 BGB). Bei Privatkunden gilt die 30-Tage-Regel nur, wenn die Rechnung ausdrücklich auf diese Folge hinweist. Im Einzelfall klären Sie das mit einem Anwalt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Darf eine Software Zahlungserinnerungen selbst verschicken?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Technisch ja. Ich rate dazu, Erinnerungen automatisch vorzubereiten und erst nach Ihrer Freigabe zu verschicken. Eine Mahnung an einen Kunden, der längst bezahlt hat, kostet mehr Vertrauen, als die Automatisierung an Zeit spart."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bekommt die Automatisierung Zugriff auf mein Konto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Für den Abgleich reicht ein reiner Lesezugriff auf die Kontoumsätze. Überweisungen auslösen muss und sollte der Workflow nicht können. Alternativ genügt ein regelmäßiger Export der Kontoumsätze aus dem Online-Banking."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preload" href="fonts/bricolage-grotesque-latin-4efd1a.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree-latin-7073ac.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a href="#inhalt" class="skip-link">Zum Inhalt springen</a>
+
+<header>
+  <div class="bar">
+    <a href="index.html" class="mark">
+      <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M7 25V7l18 18V7" stroke="#0F4C54" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="7" cy="25" r="2.8" fill="#0F4C54"/>
+        <circle cx="7" cy="7" r="2.8" fill="#0F4C54"/>
+        <circle cx="25" cy="25" r="2.8" fill="#0F4C54"/>
+        <circle cx="25" cy="7" r="3.4" fill="#FFC02E"/>
+      </svg>
+      <img src="wordmark.svg" alt="Nebraxa" class="wordmark" width="117" height="21">
+    </a>
+    <p class="claim">Ihr Ansprechpartner für Web und Automatisierung</p>
+    <nav class="bar-nav">
+      <a href="index.html#leistungen">Leistungen</a>
+      <a href="index.html#automatisierung">Automatisierung</a>
+      <a href="index.html#preise">Preise</a>
+      <a href="ratgeber.html">Ratgeber</a>
+      <a href="index.html#warum">Über mich</a>
+    </nav>
+    <a href="index.html#kontakt" class="act">Erstgespräch</a>
+    <details class="menu">
+      <summary aria-label="Menü öffnen">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 8h16M4 16h16" stroke="#0F4C54" stroke-width="1.9" stroke-linecap="round"/>
+        </svg>
+      </summary>
+      <nav class="menu-panel">
+        <a href="index.html#leistungen">Leistungen</a>
+        <a href="index.html#automatisierung">Automatisierung</a>
+        <a href="index.html#preise">Preise</a>
+        <a href="index.html#ablauf">Ablauf</a>
+        <a href="ratgeber.html">Ratgeber</a>
+        <a href="index.html#warum">Über mich</a>
+        <a href="index.html#fragen">Fragen</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main id="inhalt">
+<article class="legal">
+  <div class="shell">
+    <h1>Zahlungseingänge automatisch abgleichen: Wer hat bezahlt, wer nicht?</h1>
+    <p class="updated">Vladimir Mikulicic · 22. November 2026</p>
+
+    <div class="legal-body">
+      <p>Die Rechnung ist geschrieben, die Arbeit längst erledigt. Ob das Geld auch angekommen ist, sehen Sie erst, wenn Sie sich abends mit dem Kontoauszug und der Liste offener Rechnungen hinsetzen. Zeile für Zeile: Wer hat überwiesen, für welche Rechnung, und stimmt der Betrag? Und bei wem müssten Sie eigentlich schon nachhaken?</p>
+      <p>Dieser Abgleich ist typische Feierabendarbeit. Er wiederholt sich jede Woche, folgt festen Regeln, und die Daten liegen schon digital vor: auf dem Konto und in Ihrem Rechnungsprogramm. In diesem Artikel zeige ich, was sich davon automatisieren lässt, was Ihre Buchhaltungssoftware vielleicht schon kann und was in Ihrer Hand bleiben sollte.</p>
+
+      <h2>Warum Zahlungen nicht von selbst zur Rechnung finden</h2>
+      <p>Im Idealfall überweist der Kunde genau den Rechnungsbetrag und schreibt die Rechnungsnummer in den Verwendungszweck. In der Praxis sieht der Kontoauszug oft anders aus:</p>
+      <ul>
+        <li><strong>Verwendungszweck fehlt oder ist ungenau.</strong> „Bad Müller“, „Rechnung Oktober“ oder nur der Name des Kontoinhabers, der nicht der Name auf der Rechnung ist.</li>
+        <li><strong>Der Betrag weicht ab.</strong> Skonto abgezogen, ein Teil einbehalten, aufgerundet oder eine Gebühr fehlt.</li>
+        <li><strong>Eine Überweisung, mehrere Rechnungen.</strong> Hausverwaltungen und Geschäftskunden zahlen gern gesammelt.</li>
+        <li><strong>Mehrere Überweisungen, eine Rechnung.</strong> Ratenzahlung oder Rest nach einer Reklamation.</li>
+        <li><strong>Abschläge.</strong> Abschlagsrechnungen und Schlussrechnung für dieselbe Baustelle sehen sich ähnlich, die Zahlungen auch.</li>
+      </ul>
+      <p>Jeder dieser Fälle ist für sich lösbar. Zusammen machen sie den Abgleich zu einer Arbeit, die man ungern macht und deshalb aufschiebt. Dann fällt erst nach Wochen auf, dass eine Rechnung offen ist.</p>
+
+      <h2>Was eine Automatisierung übernimmt</h2>
+      <h3>Kontoumsätze abholen</h3>
+      <p>Die Umsätze Ihres Geschäftskontos kommen täglich über eine Bankschnittstelle in den Workflow. Dafür reicht ein reiner Lesezugriff. Wo eine Schnittstelle nicht in Frage kommt, genügt ein Export der Kontoumsätze aus dem Online-Banking, zum Beispiel als CSV- oder CAMT-Datei.</p>
+      <h3>Zahlungen zuordnen</h3>
+      <p>Jeder Zahlungseingang wird mit den offenen Rechnungen verglichen: zuerst die Rechnungsnummer im Verwendungszweck, dann Betrag, Name des Zahlers und Datum. Eine Zahlung, die genau 2 oder 3 Prozent unter dem Rechnungsbetrag liegt und innerhalb der Skontofrist kommt, wird als Zahlung mit Skonto erkannt. Für Kunden, die immer vom selben Konto zahlen, merkt sich der Workflow die Verbindung.</p>
+      <h3>Unklare Fälle sammeln</h3>
+      <p>Was sich nicht eindeutig zuordnen lässt, landet in einer kurzen Liste mit einem Vorschlag: „Passt wahrscheinlich zu Rechnung 2026-118, Betrag 50 Euro niedriger.“ Sie bestätigen oder ordnen selbst zu. Statt des ganzen Kontoauszugs sehen Sie nur noch die Fälle, bei denen wirklich jemand nachdenken muss.</p>
+      <h3>Offene Posten im Blick</h3>
+      <p>Bezahlte Rechnungen werden als bezahlt markiert, in Ihrer Buchhaltung oder in der Liste, mit der Sie heute arbeiten. Was überfällig ist, sehen Sie auf einen Blick, sortiert nach Betrag und Tagen seit Fälligkeit.</p>
+      <h3>Erinnerung vorbereiten</h3>
+      <p>Für überfällige Rechnungen bereitet der Workflow eine freundliche Zahlungserinnerung vor, mit Rechnungsnummer, Betrag und der Rechnung im Anhang. Sie lesen kurz drüber und schicken sie mit einem Klick ab, oder Sie greifen lieber zum Telefon. Automatisch verschickt wird nichts.</p>
+
+      <h2>Was Ihre Buchhaltungssoftware schon kann</h2>
+      <p>Bevor Sie etwas bauen lassen, lohnt ein Blick in die Software, die Sie schon haben. Lexware Office und sevDesk zum Beispiel holen Kontoumsätze ab und schlagen vor, welche Zahlung zu welcher Rechnung gehört. Lexware Office führt dazu eine Liste offener Posten. Wenn Sie Ihre Rechnungen dort schreiben und Ihr Geschäftskonto angebunden ist, schalten Sie diese Funktionen zuerst ein. Das kostet nichts extra und ist oft schon genug.</p>
+      <p>Eine eigene Automatisierung lohnt sich vor allem in drei Fällen:</p>
+      <ul>
+        <li>Rechnungen kommen aus mehreren Quellen, etwa aus einer Branchensoftware, einem Online-Shop und Word-Vorlagen, und keine Software sieht alle offenen Posten.</li>
+        <li>Die Buchhaltung läuft beim Steuerberater, und Sie selbst haben nur das Online-Banking und eine Excel-Liste.</li>
+        <li>Die Vorschläge der Software passen bei Ihren Kunden oft nicht, zum Beispiel wegen vieler Sammelzahlungen oder Abschläge, und die Nacharbeit frisst die Zeitersparnis.</li>
+      </ul>
+
+      <h2>Rechtzeitig erinnern: Fristen und Verzug</h2>
+      <p>Wann Sie nachhaken sollten, hängt auch an den gesetzlichen Fristen. Kurz zusammengefasst:</p>
+      <ul>
+        <li><strong>Verzug durch Mahnung.</strong> Zahlt der Kunde nach Fälligkeit nicht, kommt er mit einer Mahnung in Verzug (§ 286 Abs. 1 BGB).</li>
+        <li><strong>Verzug nach 30 Tagen.</strong> Spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung ist der Kunde auch ohne Mahnung in Verzug. Bei Privatkunden gilt das nur, wenn die Rechnung ausdrücklich auf diese Folge hinweist (§ 286 Abs. 3 BGB). Dieser Hinweis gehört in Ihre Rechnungsvorlage.</li>
+        <li><strong>Verzugszinsen.</strong> Ab Verzug können Sie Zinsen verlangen: gegenüber Privatkunden 5 Prozentpunkte über dem Basiszinssatz, zwischen Unternehmen 9 Prozentpunkte. Gegenüber Unternehmen kommt eine Pauschale von 40 Euro dazu (§ 288 BGB). Der Basiszinssatz liegt seit 1. Juli 2026 bei 1,52 Prozent.</li>
+        <li><strong>VOB/B.</strong> Ist die VOB/B vereinbart, werden Abschlagszahlungen 21 Tage nach Zugang der Aufstellung fällig und die Schlusszahlung spätestens 30 Tage nach Zugang der Schlussrechnung (§ 16 VOB/B).</li>
+      </ul>
+      <p>Ein Beispiel: Ein Geschäftskunde zahlt eine Rechnung über 20.000 Euro 30 Tage zu spät. Bei 10,52 Prozent Jahreszins sind das rund 173 Euro Verzugszinsen plus 40 Euro Pauschale. Ob Sie das einfordern, ist eine Frage der Kundenbeziehung. Wichtiger ist, dass Ihnen die überfällige Rechnung überhaupt auffällt, und zwar nach Tagen, nicht nach Monaten.</p>
+
+      <h2>Weniger zuordnen von Anfang an</h2>
+      <p>Die beste Zuordnung ist die, die gar nicht nötig wird. Ein paar Kleinigkeiten auf der Rechnung helfen jedem Abgleich, ob automatisch oder von Hand:</p>
+      <ul>
+        <li><strong>Bitte um die Rechnungsnummer.</strong> Ein Satz wie „Bitte geben Sie bei der Überweisung die Rechnungsnummer 2026-118 an“ direkt über der Bankverbindung.</li>
+        <li><strong>QR-Code zum Bezahlen.</strong> Ein Überweisungs-QR-Code, oft GiroCode genannt, enthält Empfänger, IBAN, Betrag und Verwendungszweck. Der Kunde scannt ihn mit der Banking-App, und alles ist richtig ausgefüllt. Viele Rechnungsprogramme können ihn auf die Rechnung drucken.</li>
+        <li><strong>Eindeutige Abschläge.</strong> Jede Abschlagsrechnung mit eigener Nummer und dem Bauvorhaben im Betreff, damit sich Zahlungen nicht verwechseln lassen.</li>
+        <li><strong>E-Rechnung.</strong> Wer seinen Geschäftskunden E-Rechnungen schickt, liefert Rechnungsnummer, Betrag und Bankverbindung maschinenlesbar mit. Ab 2027 bzw. 2028 ist das für viele Betriebe ohnehin Pflicht, Details im Artikel zur <a href="e-rechnung-pflicht-2027.html">E-Rechnungspflicht 2027</a>.</li>
+      </ul>
+
+      <h2>Ein Rechenbeispiel</h2>
+      <p>Wie viel Zeit das spart, hängt an Ihren Zahlen. Annahmen, die Sie durch Ihre eigenen ersetzen sollten:</p>
+      <ul>
+        <li>80 Ausgangsrechnungen im Monat</li>
+        <li>3 Minuten pro Zahlung heute: im Kontoauszug suchen, zuordnen, in der Liste abhaken</li>
+        <li>1 Stunde im Monat für Nachfassen: überfällige Rechnungen heraussuchen, Erinnerungen schreiben</li>
+        <li>mit Automatisierung: 15 Minuten in der Woche für unklare Fälle und Freigaben</li>
+      </ul>
+      <p>Das sind heute rund 5 Stunden im Monat und mit Automatisierung eine. Es bleiben etwa 4 Stunden pro Monat, rund 48 Stunden im Jahr. Nicht eingerechnet ist das Geld, das schneller auf dem Konto ist, wenn überfällige Rechnungen nach einer Woche auffallen statt nach sechs.</p>
+      <p>Bei 15 Rechnungen im Monat bleibt die Ersparnis klein. Dann reicht meist die Funktion in Ihrer Buchhaltungssoftware, oder Sie kombinieren den Abgleich mit dem <a href="rechnungseingang-automatisieren.html">automatischen Rechnungseingang</a>, damit Eingang und Ausgang an einer Stelle zusammenlaufen.</p>
+
+      <h2>Was Handarbeit bleiben sollte</h2>
+      <ul>
+        <li><strong>Der Kontakt zum Kunden.</strong> Ob Sie erinnern, anrufen oder bei einem guten Stammkunden noch eine Woche warten, entscheiden Sie. Der Workflow bereitet vor, er schickt nichts ohne Ihre Freigabe.</li>
+        <li><strong>Abweichungen klären.</strong> Ein Kunde zahlt 400 Euro weniger: Skonto zu Unrecht, eine Reklamation oder ein Versehen? Das klärt ein Mensch.</li>
+        <li><strong>Mahnung, Inkasso, Gericht.</strong> Ab der förmlichen Mahnung geht es um Rechtsfolgen. Ob und wie Sie Forderungen durchsetzen, besprechen Sie mit Ihrem Anwalt oder Inkassodienst.</li>
+      </ul>
+
+      <h2>Datenschutz und Sicherheit</h2>
+      <p>Kontoumsätze verraten viel über Ihren Betrieb und Ihre Kunden. Der Zugriff sollte deshalb so klein wie möglich sein: Lesen ja, Überweisen nein. Die Daten sollten bei Anbietern in der EU verarbeitet werden, mit einem Auftragsverarbeitungsvertrag nach Art. 28 DSGVO für jeden beteiligten Dienstleister. Und jeder Lauf wird protokolliert: welche Zahlung welcher Rechnung zugeordnet wurde und wer eine Erinnerung freigegeben hat.</p>
+
+      <h2>Wobei ich Ihnen helfe</h2>
+      <p>Ich berate nicht in Rechts- oder Steuerfragen. Wann ein Kunde in Verzug ist, was Sie einfordern dürfen und wie Zahlungen zu buchen sind, klären Ihr Anwalt und Ihr Steuerberater. Die Technik dahinter, also wie Zahlungen erkannt, zugeordnet und überfällige Rechnungen sichtbar werden, ist mein Fach. Konkret:</p>
+      <h3>Bestandsaufnahme im Erstgespräch</h3>
+      <p>Wir gehen durch, wo Ihre Rechnungen entstehen, welche Software und welche Bank Sie nutzen und wie der Abgleich heute läuft. Oft reicht es, eine Funktion in Ihrer vorhandenen Software einzuschalten und die Rechnungsvorlage anzupassen. Dann sage ich Ihnen das. Das Gespräch kostet nichts.</p>
+      <h3>Zahlungsabgleich, der zu Ihren Abläufen passt</h3>
+      <p>Wo die vorhandene Software nicht reicht, baue ich einen Workflow, der Kontoumsätze mit Lesezugriff abholt, sie den offenen Rechnungen aus allen Ihren Quellen zuordnet, unklare Fälle mit Vorschlag sammelt und Zahlungserinnerungen zur Freigabe vorbereitet. Die Ergebnisse gehen in die Buchhaltung oder in die Liste, mit der Sie und Ihr Steuerberater heute arbeiten. Mehr dazu unter <a href="ki-automatisierung.html">KI-Automatisierung</a>.</p>
+      <p>Sie bekommen vorher ein schriftliches Angebot mit festem Preis und festem Termin. Und wenn sich bei Ihrem Rechnungsvolumen eine eigene Lösung nicht lohnt, sage ich Ihnen das.</p>
+
+      <h2>Häufige Fragen</h2>
+      <h3>Kann meine Buchhaltungssoftware Zahlungen nicht schon selbst zuordnen?</h3>
+      <p>Oft ja. Lexware Office und sevDesk zum Beispiel holen Kontoumsätze ab und schlagen vor, welche Zahlung zu welcher Rechnung gehört. Wenn Ihre Rechnungen dort geschrieben werden, nutzen Sie das zuerst. Eine eigene Automatisierung lohnt sich vor allem, wenn Rechnungen aus mehreren Programmen kommen oder die Ausnahmen viel Zeit kosten.</p>
+      <h3>Ab wann ist ein Kunde in Verzug?</h3>
+      <p>Mit einer Mahnung nach Fälligkeit, und spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung (§ 286 BGB). Bei Privatkunden gilt die 30-Tage-Regel nur, wenn die Rechnung ausdrücklich auf diese Folge hinweist. Im Einzelfall klären Sie das mit einem Anwalt.</p>
+      <h3>Darf eine Software Zahlungserinnerungen selbst verschicken?</h3>
+      <p>Technisch ja. Ich rate dazu, Erinnerungen automatisch vorzubereiten und erst nach Ihrer Freigabe zu verschicken. Eine Mahnung an einen Kunden, der längst bezahlt hat, kostet mehr Vertrauen, als die Automatisierung an Zeit spart.</p>
+      <h3>Bekommt die Automatisierung Zugriff auf mein Konto?</h3>
+      <p>Für den Abgleich reicht ein reiner Lesezugriff auf die Kontoumsätze. Überweisungen auslösen muss und sollte der Workflow nicht können. Alternativ genügt ein regelmäßiger Export der Kontoumsätze aus dem Online-Banking.</p>
+
+      <p><em>Dieser Artikel ist eine allgemeine Information und ersetzt keine Rechts- oder Steuerberatung im Einzelfall. Stand: 22. November 2026.</em></p>
+
+      <h2>Quellen</h2>
+      <ul>
+        <li><a href="https://www.gesetze-im-internet.de/bgb/__286.html" rel="noopener">§ 286 BGB</a> (Verzug des Schuldners) und <a href="https://www.gesetze-im-internet.de/bgb/__288.html" rel="noopener">§ 288 BGB</a> (Verzugszinsen und Pauschale)</li>
+        <li><a href="https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-juli-2026-anpassung-auf-1-52--941386" rel="noopener">Deutsche Bundesbank: Basiszinssatz zum 1. Juli 2026</a></li>
+        <li>Vergabe- und Vertragsordnung für Bauleistungen Teil B (VOB/B), § 16 Zahlung</li>
+        <li><a href="https://www.lexware.de/funktionen/offene-posten-liste/" rel="noopener">Lexware Office: Offene Posten</a> und <a href="https://help.lexware.de/de-form/articles/548900-zuordnungsvorschlage-fur-deine-bankumsatze" rel="noopener">Zuordnungsvorschläge für Bankumsätze</a></li>
+        <li><a href="https://www.sevdesk.de/blog/automatisierter-bankabgleich/" rel="noopener">sevDesk: Automatisierter Bankabgleich</a></li>
+      </ul>
+    </div>
+  </div>
+</article>
+
+<section class="block block--tint">
+  <div class="shell check">
+    <img src="feierabend-check-cover-handwerk.png" alt="" width="2400" height="400" class="check-cover" loading="lazy">
+    <p class="door-meta">Feierabend-Check</p>
+    <h2 class="wide-head">Wie viel Büro steckt in Ihrem Feierabend?</h2>
+    <p class="lead">Zwölf kurze Fragen zu Büroarbeit, Erreichbarkeit und Auffindbarkeit bei Google. Nach etwa drei Minuten sehen Sie, wo Ihr Betrieb Zeit und Aufträge verliert. Anonym und kostenlos.</p>
+    <p class="check-act"><a href="https://tally.so/r/VLR4Jg" class="btn" rel="noopener">Check starten</a></p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="shell">
+    <h2 class="wide-head">Weitere Artikel</h2>
+    <div class="doors">
+      <a href="rechnungseingang-automatisieren.html" class="door">
+        <span class="door-meta">Automatisierung · 2. Oktober 2026</span>
+        <h3 class="door-name">Rechnungseingang automatisieren</h3>
+        <span class="door-text">Was ein automatisierter Rechnungseingang bei 60 Rechnungen im Monat spart, was die E-Rechnungspflicht ändert und was Handarbeit bleiben sollte.</span>
+        <span class="door-go">Artikel lesen</span>
+      </a>
+      <a href="e-rechnung-pflicht-2027.html" class="door">
+        <span class="door-meta">Automatisierung · 15. Oktober 2026</span>
+        <h3 class="door-name">E-Rechnungspflicht 2027</h3>
+        <span class="door-text">Was ab 2027 und 2028 gilt, wer ausgenommen ist, wo es laut ZDH-Umfrage hakt und was Sie bis Januar vorbereiten sollten.</span>
+        <span class="door-go">Artikel lesen</span>
+      </a>
+    </div>
+    <p><a href="ratgeber.html" class="lnk">Alle Artikel im Ratgeber</a></p>
+  </div>
+</section>
+
+<section class="closing" id="kontakt">
+  <div class="shell closing-grid">
+    <div>
+      <h2>Erstgespräch vereinbaren</h2>
+      <p class="lead">Sagen Sie kurz, worum es geht: neue Website, Relaunch oder ein Ablauf, der zu viel Zeit kostet. Das Gespräch kostet nichts und dauert etwa eine halbe Stunde.</p>
+      <p class="lead">Am schnellsten geht ein Anruf. Wenn niemand rangeht, sprechen Sie auf die Mailbox – ich melde mich in der Regel am selben Tag. Auf E-Mails antworte ich in der Regel innerhalb von zwei Werktagen.</p>
+    </div>
+    <div class="reach">
+      <a href="tel:+4917687923201">
+        <span>Anrufen</span>
+        <strong>+49 176 87923201</strong>
+      </a>
+      <a href="mailto:kontakt@nebraxa.de">
+        <span>Schreiben</span>
+        <strong>kontakt@nebraxa.de</strong>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="shell foot">
+    <span>© 2026 Nebraxa</span>
+    <nav>
+      <a href="index.html#fragen">Fragen</a>
+      <a href="webentwicklung.html">Webentwicklung</a>
+      <a href="ki-automatisierung.html">KI-Automatisierung</a>
+      <a href="ratgeber.html">Ratgeber</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <a href="https://www.facebook.com/nebraxa" rel="noopener">Facebook</a>
+    </nav>
+  </div>
+</footer>
+
+<a href="https://tally.so/r/VLR4Jg" class="sticker" rel="noopener"><b>Feierabend-Check</b><span>3 Minuten · kostenlos</span></a>
+
+</body>
+</html>
