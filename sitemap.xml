@@ -2,11 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://nebraxa.de/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://nebraxa.de/webentwicklung.html</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://nebraxa.de/website-betreuung.html</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://nebraxa.de/ki-automatisierung.html</loc>
